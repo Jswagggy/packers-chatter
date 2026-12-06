@@ -1,0 +1,77 @@
+{
+  "site": {
+    "name": "Packers Chatter",
+    "domain": "https://packers.chatter.com",
+    "tagline": "Every Packers voice worth hearing, in one place."
+  },
+  "sources": {
+    "youtube": [
+      {
+        "name": "Andy Herman",
+        "channelId": "UCSGx5Pq0zA_7O726M3JEptA",
+        "handle": "@PackADayPodcast"
+      },
+      {
+        "name": "Cheesehead TV",
+        "channelId": "UCMzR22wVc2Ru8Hz0fsVzkIQ",
+        "handle": "@cheeseheadtv"
+      },
+      {
+        "name": "Peter Bukowski",
+        "channelId": "UCufUP6i_pdfTjqVEswITOmw",
+        "handle": "@LockedOnPackers"
+      }
+    ],
+    "podcasts": [
+      {
+        "name": "Pack-A-Day (Andy Herman)",
+        "feedUrl": "https://feeds.simplecast.com/wX3kDX_W"
+      },
+      {
+        "name": "Packers Daily (Cheesehead TV)",
+        "feedUrl": "https://anchor.fm/s/91235c44/podcast/rss"
+      },
+      {
+        "name": "Locked On Packers (Peter Bukowski)",
+        "feedUrl": "https://rss.pdrl.fm/5b095f/feeds.simplecast.com/FkBDUQLt"
+      }
+    ]
+  },
+  "summaries": {
+    "enabled": true,
+    "model": "claude-haiku-5-5",
+    "maxBulletsPerVideo": 8,
+    "perRunLimit": 10
+  },
+  "ads": {
+    "network": "REPLACE_WITH_NETWORK",
+    "blockedCategories": [
+      "gambling",
+      "sports betting",
+      "daily fantasy sports",
+      "payday loans",
+      "crypto and trading platforms",
+      "dating",
+      "weight loss supplements",
+      "alcohol",
+      "political campaigns",
+      "firearms",
+      "pharmaceuticals",
+      "clickbait and misleading ads",
+      "auto-play video",
+      "sticky or interstitial formats"
+    ],
+    "slots": [
+      {
+        "id": "header-banner",
+        "placement": "top of every page",
+        "format": "leaderboard"
+      },
+      {
+        "id": "sidebar-rail",
+        "placement": "desktop right rail",
+        "format": "half-page"
+      }
+    ]
+  }
+}
